@@ -9,9 +9,9 @@
         "homepage": "https://agencycoda.com"
     }],
     "require": {
-        "php": ">=7.3",
-        "agencycoda/mia-core-mezzio": "v2.x-dev",
-        "agencycoda/mia-eloquent-mezzio": "v2.x-dev",
+        "php": "^8.3",
+        "agencycoda/mia-core-mezzio": "v3.x-dev",
+        "agencycoda/mia-eloquent-mezzio": "v3.x-dev",
         "laminas/laminas-code": "^4.5"
     },
     "autoload": {
@@ -39,5 +39,8 @@
             "type": "git",
             "url": "https://github.com/agencycoda/mia-auth-mezzio.git"
         }
-    ]
+    ],
+    "require-dev": {
+        "rector/rector": "^1.2"
+    }
 }
