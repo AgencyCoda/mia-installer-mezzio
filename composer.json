@@ -9,9 +9,9 @@
         "homepage": "https://agencycoda.com"
     }],
     "require": {
-        "php": "^8.4",
-        "agencycoda/mia-core-mezzio": "dev-php84",
-        "agencycoda/mia-eloquent-mezzio": "dev-php84",
+        "php": "^8.5",
+        "agencycoda/mia-core-mezzio": "dev-php85",
+        "agencycoda/mia-eloquent-mezzio": "dev-php85",
         "laminas/laminas-code": "^4.5"
     },
     "autoload": {
