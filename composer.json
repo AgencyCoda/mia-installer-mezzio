@@ -10,8 +10,8 @@
     }],
     "require": {
         "php": ">=7.3",
-        "agencycoda/mia-core-mezzio": "dev-main",
-        "agencycoda/mia-eloquent-mezzio": "dev-main",
+        "agencycoda/mia-core-mezzio": "dev-php73",
+        "agencycoda/mia-eloquent-mezzio": "dev-php73",
         "laminas/laminas-code": "^3.5"
     },
     "autoload": {
